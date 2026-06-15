@@ -1,0 +1,27 @@
+# ===== Integrated Cervical Cancer Data Platform — dependencies =====
+# All CPU-friendly. Tested on Python 3.12.
+
+# --- Core data wrangling ---
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+pyarrow>=15.0          # parquet for the text corpus
+
+# --- Acquisition: APIs + scraping ---
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.1
+selenium>=4.18         # dynamic scraping (needs a browser + driver)
+
+# --- Deliverables: dashboard ---
+streamlit>=1.31
+plotly>=5.19
+statsmodels>=0.14     # OLS trendline in the equity scatter
+
+# --- RAG assistant ---
+python-dotenv>=1.0     # load OPENROUTER_API_KEY from .env
+openai>=1.14           # OpenRouter is OpenAI-compatible
+
+# --- Optional (semantic embeddings; pulls torch, ~heavy). RAG works without it via TF-IDF. ---
+# sentence-transformers>=2.5

@@ -1,0 +1,38 @@
+# ---- Data: keep cleaned/small outputs, ignore large raw dumps ----
+data/raw/**
+!data/raw/.gitkeep
+!data/raw/**/.gitkeep
+vector_index/**
+!vector_index/.gitkeep
+
+# Large model / cache artifacts
+*.faiss
+*.bin
+.cache/
+.embeddings_cache/
+
+# ---- Secrets ----
+.env
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Selenium / browser ----
+geckodriver.log
+chromedriver.log
+*.crdownload
+
+# ---- Course reference material (not a deliverable) ----
+course-resource/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
